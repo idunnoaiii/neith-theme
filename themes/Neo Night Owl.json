@@ -467,7 +467,8 @@
       "scope": "entity.other.attribute-name",
       "settings": {
         "fontStyle": "",
-        "foreground": "#ecc48d"
+        "foreground": "#caece6"
+        // "foreground": "#ecc48d"
         // "foreground": "#c792ea"
         // "foreground": "#faf39f"
       }
@@ -1432,7 +1433,7 @@
       "name": "JSON Property Names",
       "scope": "support.type.property-name.json",
       "settings": {
-        "foreground": "#c792ea"
+        "foreground": "#80CBC4"
       }
     },
     {
@@ -1454,7 +1455,7 @@
       "name": "Strings in JSON values",
       "scope": "string.quoted.double.json punctuation.definition.string.json",
       "settings": {
-        "foreground": "#80CBC4"
+        "foreground": "#c789d6"
       }
     },
     {
